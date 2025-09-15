@@ -48,7 +48,8 @@ INSTALLED_APPS = [
 ]
 
 CORS_ALLOWED_ORIGINS = [
-    'http://localhost:5174'
+    'http://localhost:5174',
+    'http://localhost:5173'
 ]
 
 MIDDLEWARE = [

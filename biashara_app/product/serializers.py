@@ -22,6 +22,6 @@ class CategorySerializer(serializers.ModelSerializer):
         fields = (
             'id',
             'name',
-            'products'
+            'products',
             'get_absolute_url'
         )      
